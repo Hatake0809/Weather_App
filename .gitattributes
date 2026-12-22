@@ -1,2 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Flutter generates these platform folders; keep them out of the language stats.
+Weather?App/android/** linguist-generated
+Weather?App/ios/** linguist-generated
+Weather?App/linux/** linguist-generated
+Weather?App/macos/** linguist-generated
+Weather?App/web/** linguist-generated
+Weather?App/windows/** linguist-generated
