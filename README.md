@@ -27,6 +27,15 @@ dio – For handling API requests.
 
 geolocator – For accessing the device’s current location.
 
+▶️ Running the App
+
+Get your own key from CollectAPI and pass it when you start the app:
+
+```
+cd "Weather App"
+flutter run --dart-define=COLLECTAPI_KEY=your_key
+```
+
 💡 Future Improvements
 
 Allow users to save multiple locations for quick access.
@@ -69,6 +78,15 @@ Kullanılan Paketler:
 dio – API isteklerini yönetmek için.
 
 geolocator – Cihazın mevcut konumuna erişmek için.
+
+▶️ Uygulamayı Çalıştırma
+
+CollectAPI üzerinden kendi anahtarınızı alın ve uygulamayı başlatırken verin:
+
+```
+cd "Weather App"
+flutter run --dart-define=COLLECTAPI_KEY=your_key
+```
 
 💡 Gelecekte Planlanan Özellikler
 
